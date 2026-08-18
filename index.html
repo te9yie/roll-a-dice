@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Roll a Dice</title>
+<meta name="description" content="Roll a realistic 3D die with a tap.">
+<meta name="theme-color" content="#1e293b">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/svg+xml" href="icons/icon.svg">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <div class="scene" id="scene" role="button" tabindex="0" aria-label="Roll the die">
+    <div class="cube" id="cube">
+      <div class="face face--1">
+        <span class="pip pip--center"></span>
+      </div>
+      <div class="face face--2">
+        <span class="pip pip--tl"></span>
+        <span class="pip pip--br"></span>
+      </div>
+      <div class="face face--3">
+        <span class="pip pip--tl"></span>
+        <span class="pip pip--center"></span>
+        <span class="pip pip--br"></span>
+      </div>
+      <div class="face face--4">
+        <span class="pip pip--tl"></span>
+        <span class="pip pip--tr"></span>
+        <span class="pip pip--bl"></span>
+        <span class="pip pip--br"></span>
+      </div>
+      <div class="face face--5">
+        <span class="pip pip--tl"></span>
+        <span class="pip pip--tr"></span>
+        <span class="pip pip--center"></span>
+        <span class="pip pip--bl"></span>
+        <span class="pip pip--br"></span>
+      </div>
+      <div class="face face--6">
+        <span class="pip pip--tl"></span>
+        <span class="pip pip--tr"></span>
+        <span class="pip pip--ml"></span>
+        <span class="pip pip--mr"></span>
+        <span class="pip pip--bl"></span>
+        <span class="pip pip--br"></span>
+      </div>
+    </div>
+  </div>
+
+  <button type="button" id="roll-btn" class="roll-btn">Roll</button>
+
+  <section class="history" aria-live="polite">
+    <h2>Roll History</h2>
+    <p class="history-empty" id="history-empty">No rolls yet.</p>
+    <ol class="history-list" id="history-list"></ol>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
